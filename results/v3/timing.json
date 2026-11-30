@@ -1,0 +1,8 @@
+{
+  "n_users": 6279,
+  "candidates_single_ms_per_user": 1.1119625088613425,
+  "candidates_consensus_ms_per_user": 1.8166707864236438,
+  "rerank_cp_ms_per_user": 0.32675034834129923,
+  "rerank_sapr_ms_per_user": 0.3311022368749007,
+  "note": "per user-list (v1 lists of returning users + v2 lists of all users); M=100 candidates, K=10"
+}

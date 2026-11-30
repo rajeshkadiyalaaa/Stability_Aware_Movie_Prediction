@@ -1,0 +1,23 @@
+# data and caches (MovieLens 25M is downloaded with scripts/download_data.sh; its licence forbids redistribution)
+data/
+results/raw/
+spark-warehouse/
+metastore_db/
+derby.log
+checkpoints/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# tools and editors
+node_modules/
+.superpowers/
+.DS_Store
+*.log
+*.bkp
+~$*
+.~lock.*

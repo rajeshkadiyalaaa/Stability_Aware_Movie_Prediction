@@ -1,0 +1,26 @@
+[
+  {
+    "target": 1000000,
+    "users": 6546,
+    "rows": 1000051,
+    "path": "data/scaling/ratings_1000000.csv"
+  },
+  {
+    "target": 5000000,
+    "users": 32532,
+    "rows": 5000324,
+    "path": "data/scaling/ratings_5000000.csv"
+  },
+  {
+    "target": 10000000,
+    "users": 64908,
+    "rows": 10000233,
+    "path": "data/scaling/ratings_10000000.csv"
+  },
+  {
+    "target": 25000095,
+    "users": 162541,
+    "rows": 25000095,
+    "path": "data/scaling/ratings_25000095.csv"
+  }
+]

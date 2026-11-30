@@ -1,0 +1,49 @@
+{
+  "cp_single_lam": 10.0,
+  "cp_cons_lam": 10.0,
+  "cont_eta": 1.0,
+  "sapr_lam": 5.0,
+  "sapr_eta": 0.2,
+  "sapr_fallback": false,
+  "b5_lam": 5.0,
+  "b5_alpha": 0.3,
+  "b5_fallback": false,
+  "sapr98_lam": 5.0,
+  "sapr98_eta": 0.05,
+  "sapr98_fallback": false,
+  "b5_98_lam": 5.0,
+  "b5_98_alpha": 0.1,
+  "b5_98_fallback": false,
+  "b1_ndcg": 0.0910473062019828,
+  "b1_miscal": 0.17290422074726783,
+  "b1_upd": 0.6850585020315859,
+  "n_users": 7784,
+  "updates": [
+    -5,
+    -4,
+    -3,
+    -2,
+    -1
+  ],
+  "cutoffs": {
+    "-6": "2014-03-24",
+    "-5": "2014-09-22",
+    "-4": "2015-03-24",
+    "-3": "2015-09-23",
+    "-2": "2016-03-23",
+    "-1": "2016-09-22"
+  },
+  "val_seeds": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      5,
+      6,
+      7
+    ]
+  ],
+  "smoke": false
+}

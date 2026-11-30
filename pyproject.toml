@@ -1,0 +1,17 @@
+[project]
+name = "sapr"
+version = "0.1.0"
+description = "Stability-aware popularity re-ranking for movie recommendation"
+requires-python = ">=3.12"
+dependencies = ["pyspark==4.0.*", "numpy", "pandas<3", "pyarrow", "psutil", "matplotlib", "python-docx"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["sapr"]

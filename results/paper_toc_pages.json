@@ -1,0 +1,21 @@
+{
+ "DECLARATION": 2,
+ "ABSTRACT": 4,
+ "1 INTRODUCTION": 4,
+ "2 LITERATURE REVIEW": 5,
+ "3 PROPOSED METHODOLOGY": 6,
+ "3.1 System Architecture": 6,
+ "3.2 Dataset and Preprocessing": 7,
+ "3.3 Consensus Candidates and SAPR Re-ranking": 7,
+ "3.4 Experimental Procedure": 9,
+ "4 RESULTS AND DISCUSSION": 10,
+ "4.1 Experimental Setup": 10,
+ "4.2 Evaluation Metrics": 11,
+ "4.3 Comparison with Baselines": 11,
+ "4.4 Comparative Analysis": 12,
+ "4.5 New Releases and Retained Movies": 13,
+ "4.6 Ablation Study": 13,
+ "4.7 Computational Analysis": 13,
+ "5 CONCLUSION": 14,
+ "REFERENCES": 14
+}

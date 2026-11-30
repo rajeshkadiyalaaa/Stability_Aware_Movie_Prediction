@@ -1,0 +1,34 @@
+{
+  "input_rows": 25000095,
+  "rejected": 0,
+  "valid_rows": 25000095,
+  "exact_duplicates": 0,
+  "conflicts_removed": 0,
+  "cutoff1": 1421944985,
+  "cutoff1_utc": "2015-01-22T16:43:05+00:00",
+  "cutoff2": 1490320205,
+  "cutoff2_utc": "2017-03-24T01:50:05+00:00",
+  "counts": {
+    "train": {
+      "ratings": 17500066,
+      "users": 122029,
+      "movies": 22931
+    },
+    "val": {
+      "ratings": 3750014,
+      "users": 26554,
+      "movies": 36402
+    },
+    "test": {
+      "ratings": 3750015,
+      "users": 24525,
+      "movies": 53175
+    }
+  },
+  "shares": {
+    "train": 0.699999980000076,
+    "val": 0.149999990000038,
+    "test": 0.15000002999988601
+  },
+  "wall_seconds": 272.6608742909739
+}
